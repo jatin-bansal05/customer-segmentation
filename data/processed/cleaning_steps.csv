@@ -1,0 +1,6 @@
+step,rows
+raw rows,1067371
+after removing rows without customer ID,824364
+after removing cancellations,805620
+after removing returns and zero prices,805549
+after removing duplicates,779425

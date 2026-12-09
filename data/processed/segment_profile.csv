@@ -1,0 +1,5 @@
+segment,customers,avg_recency_days,avg_orders,avg_spend,total_revenue,share_of_customers_%,share_of_revenue_%,recommended_action
+Champions,1280,30.9,14.1,5824.1,7454897.5,22.1,65.3,"Reward them: early access to new products, loyalty perks, ask for reviews and referrals."
+New / Promising,1194,29.9,2.8,783.7,935724.0,20.6,8.2,"Turn them into regulars: welcome series, second-order discount and product recommendations."
+At Risk (High Value),1444,243.9,4.7,1709.0,2467770.8,24.9,21.6,"Win them back first: personal outreach and a strong, time-limited offer - they used to spend a lot."
+Lost / Hibernating,1878,401.0,1.3,301.5,566185.6,32.4,5.0,"Low-cost reactivation email only; if there is no response, stop spending marketing budget on them."
